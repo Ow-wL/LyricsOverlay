@@ -8,7 +8,9 @@
 
 [![tests](https://github.com/Ow-wL/LyricsOverlay/actions/workflows/tests.yml/badge.svg)](https://github.com/Ow-wL/LyricsOverlay/actions/workflows/tests.yml) [![release](https://img.shields.io/github/v/release/Ow-wL/LyricsOverlay?label=%EB%A6%B4%EB%A6%AC%EC%8A%A4&color=5B4BE0)](https://github.com/Ow-wL/LyricsOverlay/releases/latest) ![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-0078D4?logo=windows&logoColor=white) ![Python](https://img.shields.io/badge/Python_3.10-3776AB?logo=python&logoColor=white) ![PySide6](https://img.shields.io/badge/PySide6-Qt_6-41CD52?logo=qt&logoColor=white) ![OCR](https://img.shields.io/badge/Windows_OCR-%ED%95%9C%EA%B5%AD%EC%96%B4-5B4BE0)
 
-<img src="asset/screenshots/overlay.png" alt="바탕화면 위에 떠 있는 가사 오버레이. 곡 정보, 현재 가사, 다음 가사와 재생 버튼" width="760">
+<img src="asset/screenshots/demo.gif" alt="시연: 다른 창에서 작업하는 동안 화면 아래 오버레이의 가사가 한 줄씩 넘어간다" width="760">
+
+<sub>실제 오버레이 화면을 예시 배경 위에 합성한 시연입니다. 곡 정보와 가사 문장은 지어낸 것입니다.</sub>
 
 </div>
 
